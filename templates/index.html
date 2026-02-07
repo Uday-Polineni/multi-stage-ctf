@@ -1,0 +1,11 @@
+{% extends "base.html" %} {% block content %}
+<h2>Welcome</h2>
+<p>
+  This is a multi-stage CTF with a single final flag.<br />
+  Your job is to follow the trail and uncover what happened.
+</p>
+
+<p>When you are ready, begin the investigation.</p>
+
+<a href="{{ url_for('stage1') }}" role="button"> Start Investigation </a>
+{% endblock %}

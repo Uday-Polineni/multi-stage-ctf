@@ -1,0 +1,24 @@
+{% extends "base.html" %} {% block content %}
+<h2>Stage 2 – Cryptography</h2>
+
+<p>
+  The attacker left behind an encrypted payload. If decrypted correctly, it
+  reveals a clear instruction.
+</p>
+
+<p>
+  <strong>Hint:</strong> Use the cipher hinted by the previous stage before
+  applying anything else.
+</p>
+
+<pre>{{ encoded_blob }}</pre>
+
+<form method="POST">
+  <label for="output">Recovered plaintext</label>
+  <input type="text" id="output" name="output" required />
+  <button type="submit">Submit</button>
+</form>
+
+{% if message %}
+<p style="color: #ff6b6b">{{ message }}</p>
+{% endif %} {% endblock %}
